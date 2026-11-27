@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Claire Yukii — Click to Inspire</title>
+<meta name="description" content="Claire Yukii — videos, photos and little sparks of inspiration.">
+<meta name="theme-color" content="#ffd1e3">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Claire Yukii — Click to Inspire">
+<meta property="og:description" content="Videos, photos and little sparks of inspiration.">
+<meta property="og:image" content="media/photo-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600;1,700&family=Quicksand:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+
+<div id="editbanner" class="editbanner" hidden>✏️ Edit mode — only you see this. Tap any text to change it.</div>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow" id="name">✦ Claire Yukii ✦</p>
+    <a class="title-link" id="titleLink" href="https://t.me/ClaireYukiiOfficialChannel" target="_blank" rel="noopener noreferrer"><h1 id="title">Click to Inspire</h1></a>
+    <p class="tagline" id="tagline">Watch, smile, and let a little sparkle in.</p>
+    <a class="cue" id="cue" href="#gallery" aria-label="Scroll to videos and photos">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <section class="gallery" id="gallery" aria-labelledby="gtitle">
+    <h2 id="gtitle">Videos &amp; Photos</h2>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Nothing here yet — check back soon ✨</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <h2 class="visually-hidden">Follow</h2>
+  <div class="socials">
+    <a class="social" id="fb" href="#" target="_blank" rel="noopener noreferrer nofollow">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg>
+      <span>Facebook</span>
+    </a>
+    <a class="social" id="ig" href="#" target="_blank" rel="noopener noreferrer nofollow">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+      <span>Instagram</span>
+    </a>
+  </div>
+  <p class="fine">© <span id="year"></span> ClaireYukii.com · <a href="privacy.html">Privacy</a></p>
+</footer>
+
+<dialog id="lb" class="lb" aria-label="Media viewer">
+  <button class="lb-x" id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+  <div class="lb-stage" id="lbStage"></div>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+  <p class="lb-cap" id="lbCap"></p>
+</dialog>
+
+<dialog id="linksDlg" class="card-dlg">
+  <form method="dialog" id="linksForm">
+    <h3>Social links</h3>
+    <label>Facebook link<input id="fbInput" type="url" inputmode="url" placeholder="https://facebook.com/yourpage" autocomplete="off"></label>
+    <label>"Click to Inspire" button link (Telegram)<input id="tgInput" type="url" inputmode="url" placeholder="https://t.me/yourchannel" autocomplete="off"></label>
+    <label>Instagram link<input id="igInput" type="url" inputmode="url" placeholder="https://instagram.com/yourname" autocomplete="off"></label>
+    <div class="row"><button value="cancel" class="btn ghost">Cancel</button><button value="ok" class="btn">Save</button></div>
+  </form>
+</dialog>
+
+<dialog id="capDlg" class="card-dlg">
+  <form method="dialog" id="capForm">
+    <h3>Caption</h3>
+    <label>Caption (optional)<input id="capInput" type="text" maxlength="140" autocomplete="off"></label>
+    <div class="row"><button value="cancel" class="btn ghost">Cancel</button><button value="ok" class="btn">Save</button></div>
+  </form>
+</dialog>
+
+<div id="toolbar" class="toolbar" hidden>
+  <button class="btn" id="addBtn">＋ Add</button>
+  <button class="btn" id="linksBtn">🔗 Links</button>
+  <button class="btn primary" id="saveBtn">⬇ Publish</button>
+  <button class="btn ghost" id="resetBtn">↺ Reset</button>
+  <input type="file" id="fileIn" accept="image/*,video/*" multiple hidden>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

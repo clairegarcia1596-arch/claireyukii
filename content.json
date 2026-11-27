@@ -1,0 +1,22 @@
+{
+  "name": "✦ Claire Yukii ✦",
+  "title": "Click to Inspire",
+  "tagline": "Watch, smile, and let a little sparkle in.",
+  "galleryTitle": "Videos & Photos",
+  "facebook": "",
+  "instagram": "",
+  "items": [
+    {
+      "type": "video",
+      "src": "media/video-1.mp4",
+      "poster": "media/video-1-poster.jpg",
+      "caption": "Mediacon day ✨"
+    },
+    {
+      "type": "photo",
+      "src": "media/photo-1.jpg",
+      "caption": "Golden hour mood"
+    }
+  ],
+  "titleLink": "https://t.me/ClaireYukiiOfficialChannel"
+}
